@@ -9,8 +9,13 @@
 
 - ## how the game works
 you can turn the cell with left and right key and you go forward with the up key
-you have to go towards oxygen(red particles) and glucose(white particles) to consume them. one you have them press space to turn 1 oxygen and 1 glucose turn 1 co2 and energy (water is omitted) you then have to release the co2 by opening the cell membrane using the down key
-
+you have to go towards oxygen(red particles) and glucose(white particles) to consume them. once you have one of each press space to turn 1 oxygen and 1 glucose into 1 co2 and energy (water is omitted) you then have to release the co2 by opening the cell membrane using the down key
+- ### death
+- if you run out of energy then your cell dies releasing all of its nutrients
+- ### plant life
+- I started working on a plant like cell.
+-  It turns 1 co2 into 1 oxygen and 1 glucose it then uses glucose to grow until it can divide
+- I also started working on the ablity to eat these cells
 - ### shop
 - to buy items in the shop you simply click the upgrades button and then they required material are used from your cell (currently all upgrades just take energy)
 - the two items are
